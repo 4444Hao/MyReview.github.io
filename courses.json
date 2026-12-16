@@ -1,0 +1,56 @@
+[
+  {
+    "id": "xigai",
+    "title": "习概",
+    "description": "交互式考试知识地图",
+    "category": "公共课程",
+    "semester": "2026 秋季学期",
+    "version": "V1.0 · 公开版",
+    "path": "./习概_交互式考试知识地图_V1.0.html"
+  },
+  {
+    "id": "polymer",
+    "title": "高分子化学与物理",
+    "description": "交互式期末复习知识库",
+    "category": "专业课程",
+    "semester": "2026 秋季学期",
+    "version": "V5 · 公开版",
+    "path": "./高分子化学与物理_交互式期末复习知识库_V5.html"
+  },
+  {
+    "id": "flexible",
+    "title": "柔性电子学基础",
+    "description": "全课程知识宇宙与交互式科学图解",
+    "category": "专业课程",
+    "semester": "2026 秋季学期",
+    "version": "V2.0 · 公开版",
+    "path": "./柔性电子学基础_期末复习知识宇宙_V2.0.html"
+  },
+  {
+    "id": "bioe",
+    "title": "生物电子学",
+    "description": "生物电子学期末复习知识地图",
+    "category": "专业课程",
+    "semester": "2026 秋季学期",
+    "version": "Atlas · 公开版",
+    "path": "./BIOE_Atlas_生物电子学期末复习.html"
+  },
+  {
+    "id": "semiconductor",
+    "title": "微电子学",
+    "description": "微电子学期末复习知识地图",
+    "category": "专业课程",
+    "semester": "2026 秋季学期",
+    "version": "Atlas · 公开版",
+    "path": "./semiconductor_review_atlas.html"
+  },
+  {
+    "id": "instrument",
+    "title": "现代仪器分析",
+    "description": "全课程知识地图与期末复习知识库",
+    "category": "专业课程",
+    "semester": "2026 秋季学期",
+    "version": "V1.0 · 公开版",
+    "path": "./现代仪器分析_期末复习知识库_V1.0.html"
+  }
+]

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MyReview 个人复习工作台，集中访问交互式课程复习资料。">
+  <meta name="color-scheme" content="light dark">
+  <title>MyReview · 个人复习工作台</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#courses">跳转至课程</a>
+  <header class="topbar shell">
+    <a class="brand" href="./index.html"><img src="./assets/favicon.svg" width="32" height="32" alt=""><span>MyReview<span class="brand-dot">.</span></span></a>
+    <div class="header-actions">
+      <button id="theme" class="theme-button" type="button" aria-label="切换主题" title="切换主题">主题 · 自动</button>
+      <a class="repo" href="https://github.com/4444Hao/MyReview.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span> PERSONAL LEARNING WORKSPACE</p>
+        <h1 id="hero-title">个人复习<span>工作台</span></h1>
+        <p class="intro">把分散的知识，整理成随时可以打开的复习入口。</p>
+        <div class="hero-meta"><span class="count"><strong id="total">02</strong> 门课程</span><span class="divider"></span><span id="term-summary">2026 秋季学期</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 260 180" fill="none"><g stroke="currentColor" stroke-width="1"><path opacity=".22" d="M20 24H240M20 62H240M20 100H240M20 138H240M45 10V164M95 10V164M145 10V164M195 10V164"/><rect x="44" y="25" width="148" height="108" rx="9" transform="rotate(9 44 25)" opacity=".35"/><rect x="52" y="31" width="148" height="108" rx="9" fill="var(--surface)"/><path d="M70 58H180M70 68H148M70 96H113M70 106H137" opacity=".6"/><rect x="159" y="88" width="23" height="23" rx="5" fill="currentColor" opacity=".15"/><path d="m165 99 4 4 8-8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="31" r="3" fill="currentColor"/><circle cx="200" cy="139" r="3" fill="currentColor"/><path d="M26 150h20m-10-10v20M221 25h14m-7-7v14" opacity=".7"/></g></svg>
+        <span>01 / REVIEW SYSTEM</span>
+      </div>
+    </section>
+    <section id="courses" aria-labelledby="courses-title">
+      <div class="section-heading"><div><p class="eyebrow">COURSE LIBRARY</p><h2 id="courses-title">课程目录</h2></div><p id="result-count" class="result-count" aria-live="polite">共 6 门课程</p></div>
+      <div class="toolbar" id="toolbar" hidden>
+        <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4" stroke-linecap="round"/></svg><span class="sr-only">搜索课程</span><input id="search" type="search" placeholder="搜索课程、关键词…" autocomplete="off"></label>
+        <label class="select-field"><span class="sr-only">课程类别</span><select id="category"><option value="">全部类别</option></select></label>
+        <label class="select-field"><span class="sr-only">学期</span><select id="semester"><option value="">全部学期</option></select></label>
+      </div>
+      <p id="notice" class="notice" role="status" hidden></p>
+      <div id="course-grid" class="course-grid">
+<article class="card" data-category="公共课程"><div class="card-top"><span class="card-number">01</span><span class="badge">公共课程</span></div><div class="card-content"><h3>习概</h3><p>交互式考试知识地图</p></div><div class="card-meta"><span>2026 秋季学期</span><span>V1.0 · 公开版</span></div><a class="card-link" href="./习概_交互式考试知识地图_V1.0.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+<article class="card" data-category="专业课程"><div class="card-top"><span class="card-number">02</span><span class="badge">专业课程</span></div><div class="card-content"><h3>高分子化学与物理</h3><p>交互式期末复习知识库</p></div><div class="card-meta"><span>2026 秋季学期</span><span>V5 · 公开版</span></div><a class="card-link" href="./高分子化学与物理_交互式期末复习知识库_V5.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+<article class="card" data-category="专业课程"><div class="card-top"><span class="card-number">03</span><span class="badge">专业课程</span></div><div class="card-content"><h3>柔性电子学基础</h3><p>全课程知识宇宙与交互式科学图解</p></div><div class="card-meta"><span>2026 秋季学期</span><span>V2.0 · 公开版</span></div><a class="card-link" href="./柔性电子学基础_期末复习知识宇宙_V2.0.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+<article class="card" data-category="专业课程"><div class="card-top"><span class="card-number">04</span><span class="badge">专业课程</span></div><div class="card-content"><h3>生物电子学</h3><p>生物电子学期末复习知识地图</p></div><div class="card-meta"><span>2026 秋季学期</span><span>Atlas · 公开版</span></div><a class="card-link" href="./BIOE_Atlas_生物电子学期末复习.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+<article class="card" data-category="专业课程"><div class="card-top"><span class="card-number">05</span><span class="badge">专业课程</span></div><div class="card-content"><h3>微电子学</h3><p>微电子学期末复习知识地图</p></div><div class="card-meta"><span>2026 秋季学期</span><span>Atlas · 公开版</span></div><a class="card-link" href="./semiconductor_review_atlas.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+<article class="card" data-category="专业课程"><div class="card-top"><span class="card-number">06</span><span class="badge">专业课程</span></div><div class="card-content"><h3>现代仪器分析</h3><p>全课程知识地图与期末复习知识库</p></div><div class="card-meta"><span>2026 秋季学期</span><span>V1.0 · 公开版</span></div><a class="card-link" href="./现代仪器分析_期末复习知识库_V1.0.html">开始复习 <span aria-hidden="true">↗</span></a></article>
+</div>
+      <div id="empty" class="empty" hidden><h3>没有找到匹配的课程</h3><p>试试其他关键词，或清除筛选条件。</p><button id="reset" type="button">清除筛选</button></div>
+      <noscript><p class="notice">JavaScript 已关闭，当前显示初始课程入口。</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer"><span>MyReview <span aria-hidden="true">/</span> Personal Knowledge Workspace</span><span>V1.0 · Static site</span></footer>
+  <!-- 本地 file:// 预览时的初始快照；在线以 courses.json 为准。 -->
+  <script type="application/json" id="fallback-courses">[{"id":"xigai","title":"习概","description":"交互式考试知识地图","category":"公共课程","semester":"2026 秋季学期","version":"V1.0 · 公开版","path":"./习概_交互式考试知识地图_V1.0.html"},{"id":"polymer","title":"高分子化学与物理","description":"交互式期末复习知识库","category":"专业课程","semester":"2026 秋季学期","version":"V5 · 公开版","path":"./高分子化学与物理_交互式期末复习知识库_V5.html"},{"id":"flexible","title":"柔性电子学基础","description":"全课程知识宇宙与交互式科学图解","category":"专业课程","semester":"2026 秋季学期","version":"V2.0 · 公开版","path":"./柔性电子学基础_期末复习知识宇宙_V2.0.html"},{"id":"bioe","title":"生物电子学","description":"生物电子学期末复习知识地图","category":"专业课程","semester":"2026 秋季学期","version":"Atlas · 公开版","path":"./BIOE_Atlas_生物电子学期末复习.html"},{"id":"semiconductor","title":"微电子学","description":"微电子学期末复习知识地图","category":"专业课程","semester":"2026 秋季学期","version":"Atlas · 公开版","path":"./semiconductor_review_atlas.html"},{"id":"instrument","title":"现代仪器分析","description":"全课程知识地图与期末复习知识库","category":"专业课程","semester":"2026 秋季学期","version":"V1.0 · 公开版","path":"./现代仪器分析_期末复习知识库_V1.0.html"}]</script>
+<details style="margin:24px auto 16px;max-width:1100px;padding:14px 18px;border:1px solid #8a9a9a;border-radius:12px;font:14px/1.7 system-ui,sans-serif;text-align:left;color:inherit;background:transparent" id="myreview-copyright"><summary style="cursor:pointer;font-weight:700">MyReview · 个人复习与版权说明 · 4444hao</summary><p>MyReview 是4444hao自用的课程复习建立的个人学习工作台，不属于学校、老师或任何教学机构的官方资料，也不用于商业销售。</p><p>必要的参考页码仅用于定位来源，原始教学资料请通过合法渠道取得。部分笔记和练习借助 AI 辅助整理，可能存在疏漏，请以正式教材与授课要求为准。</p><p>第三方作品的相关权利归其权利人所有。如果发现本站仍有不适合公开传播的内容、引用不当或署名遗漏，欢迎通过本仓库的 Issues 联系我，我会核查并处理。</p><p>这个说明不是对第三方作品的再授权。</p><p>维护者：4444hao</p></details>
+</body>
+</html>
